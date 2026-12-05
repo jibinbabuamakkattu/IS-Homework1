@@ -1,0 +1,371 @@
+feature_set,target,model,feature,mean_abs_shap,share_pct
+set_a,area,gbr,WIDTH,0.2792899260190025,36.16088516924432
+set_a,area,gbr,PIPELINE,0.02085454719967675,2.7001292072840015
+set_a,area,gbr,LOW_POWER,0.0026698625243071236,0.3456787487299843
+set_a,area,gbr,FP_CORE_UTIL,0.02024361959513885,2.621029745053798
+set_a,area,gbr,PL_TARGET_DENSITY_PCT,0.011828749829234719,1.5315198452291199
+set_a,area,gbr,CLOCK_PERIOD_ns,0.01168618268412184,1.5130610549790804
+set_a,area,gbr,adder_name_brent_kung,0.0,0.0
+set_a,area,gbr,adder_name_cla,0.0,0.0
+set_a,area,gbr,adder_name_csel,0.01113804724999733,1.4420915689933176
+set_a,area,gbr,adder_name_kogge_stone,0.010262854924244986,1.3287766004098067
+set_a,area,gbr,adder_name_ripple,0.007013826069010329,0.9081106601076561
+set_a,area,gbr,mul_name_array,0.0005967690739028231,0.07726629549999599
+set_a,area,gbr,mul_name_booth,0.0,0.0
+set_a,area,gbr,mul_name_none,0.2538394196199897,32.86569707380545
+set_a,area,gbr,mul_name_wallace,0.014065882302755264,1.821171146428791
+set_a,area,gbr,SYNTH_STRATEGY_AREA 0,0.007140271431147162,0.9244820927818961
+set_a,area,gbr,SYNTH_STRATEGY_AREA 2,0.003023936868384895,0.39152229876444083
+set_a,area,gbr,SYNTH_STRATEGY_DELAY 1,0.10412457013224201,13.481462355333033
+set_a,area,gbr,SYNTH_STRATEGY_DELAY 4,0.014575210864569851,1.8871161373553185
+set_a,cells,mlp,WIDTH,0.3659588269393054,34.52237331920973
+set_a,cells,mlp,PIPELINE,0.024370590718939177,2.2989761931563453
+set_a,cells,mlp,LOW_POWER,0.0011906106193584976,0.1123151055627536
+set_a,cells,mlp,FP_CORE_UTIL,0.010350385895796855,0.9763936803520354
+set_a,cells,mlp,PL_TARGET_DENSITY_PCT,0.030559252778371487,2.8827776654394146
+set_a,cells,mlp,CLOCK_PERIOD_ns,0.04288140923276333,4.04517642153439
+set_a,cells,mlp,adder_name_brent_kung,0.01209135818273841,1.1406266235245273
+set_a,cells,mlp,adder_name_cla,0.023363060876970376,2.2039318363209244
+set_a,cells,mlp,adder_name_csel,0.02093325807569575,1.974718730302372
+set_a,cells,mlp,adder_name_kogge_stone,0.03511548986333785,3.3125859006814733
+set_a,cells,mlp,adder_name_ripple,0.014704273749518666,1.3871134958385072
+set_a,cells,mlp,mul_name_array,0.019470021960701234,1.8366857612974496
+set_a,cells,mlp,mul_name_booth,0.00907628386922012,0.8562024933376049
+set_a,cells,mlp,mul_name_none,0.22539851400268823,21.262751635408588
+set_a,cells,mlp,mul_name_wallace,0.03234344791356843,3.051087994354646
+set_a,cells,mlp,SYNTH_STRATEGY_AREA 0,0.03286947118006936,3.1007098923496
+set_a,cells,mlp,SYNTH_STRATEGY_AREA 2,0.02216619363711289,2.091026518491974
+set_a,cells,mlp,SYNTH_STRATEGY_DELAY 1,0.11279075701096564,10.640007382946985
+set_a,cells,mlp,SYNTH_STRATEGY_DELAY 4,0.02442956367232655,2.304539349890676
+set_a,delay,mlp,WIDTH,0.08341764378613274,16.35688261684193
+set_a,delay,mlp,PIPELINE,0.028670596825846356,5.62185127210617
+set_a,delay,mlp,LOW_POWER,0.10659928702846692,20.902436772657122
+set_a,delay,mlp,FP_CORE_UTIL,0.002654884133010501,0.5205808526107992
+set_a,delay,mlp,PL_TARGET_DENSITY_PCT,0.004021383676585378,0.788529833374723
+set_a,delay,mlp,CLOCK_PERIOD_ns,0.1580509151324813,30.991288520860937
+set_a,delay,mlp,adder_name_brent_kung,0.0003632312088904418,0.07122390392405482
+set_a,delay,mlp,adder_name_cla,0.002467874731825992,0.48391126228691833
+set_a,delay,mlp,adder_name_csel,0.0012765476750861426,0.2503108398712363
+set_a,delay,mlp,adder_name_kogge_stone,0.006159378115469279,1.2077567796781181
+set_a,delay,mlp,adder_name_ripple,0.0,0.0
+set_a,delay,mlp,mul_name_array,0.010479050912814543,2.054776399058539
+set_a,delay,mlp,mul_name_booth,0.00018924740857513198,0.037108428230617926
+set_a,delay,mlp,mul_name_none,0.052952857415296734,10.38321910876561
+set_a,delay,mlp,mul_name_wallace,0.0016695461218589488,0.32737162906044875
+set_a,delay,mlp,SYNTH_STRATEGY_AREA 0,0.00289634223602038,0.5679269735099186
+set_a,delay,mlp,SYNTH_STRATEGY_AREA 2,0.004014313144695439,0.787143413728792
+set_a,delay,mlp,SYNTH_STRATEGY_DELAY 1,0.036130814945110876,7.08468223369145
+set_a,delay,mlp,SYNTH_STRATEGY_DELAY 4,0.007971060879973997,1.562999159742629
+set_a,delay_norm,ridge,WIDTH,0.018803159442435772,18.993737184888296
+set_a,delay_norm,ridge,PIPELINE,0.017497226744308446,17.67456832258516
+set_a,delay_norm,ridge,LOW_POWER,0.006504457483383339,6.5703828310280565
+set_a,delay_norm,ridge,FP_CORE_UTIL,0.007490725031100702,7.56664660535157
+set_a,delay_norm,ridge,PL_TARGET_DENSITY_PCT,0.016906590595383714,17.077945833746778
+set_a,delay_norm,ridge,CLOCK_PERIOD_ns,0.00855880868789016,8.645555728610349
+set_a,delay_norm,ridge,adder_name_brent_kung,0.0008192963441660853,0.827600249057643
+set_a,delay_norm,ridge,adder_name_cla,0.0020020473914419495,2.022338963893486
+set_a,delay_norm,ridge,adder_name_csel,0.0011037998922310763,1.1149873574134428
+set_a,delay_norm,ridge,adder_name_kogge_stone,0.00035017563295166974,0.3537248067909981
+set_a,delay_norm,ridge,adder_name_ripple,0.0004716748643880904,0.4764554828315959
+set_a,delay_norm,ridge,mul_name_array,5.699162618532309e-06,0.005756925972028024
+set_a,delay_norm,ridge,mul_name_booth,0.00017897003307518954,0.18078396785431752
+set_a,delay_norm,ridge,mul_name_none,0.00306597973511451,3.0970546987721934
+set_a,delay_norm,ridge,mul_name_wallace,0.0013069329375226492,1.3201792395354797
+set_a,delay_norm,ridge,SYNTH_STRATEGY_AREA 0,0.0012204228166426152,1.2327923030550099
+set_a,delay_norm,ridge,SYNTH_STRATEGY_AREA 2,0.000201139687864128,0.20317832119849413
+set_a,delay_norm,ridge,SYNTH_STRATEGY_DELAY 1,0.006373950724890623,6.438553332945513
+set_a,delay_norm,ridge,SYNTH_STRATEGY_DELAY 4,0.0061355713096782095,6.197757844469592
+set_a,power,mlp,WIDTH,0.29347611206402185,30.54679611962371
+set_a,power,mlp,PIPELINE,0.10370293146737393,10.794037996012865
+set_a,power,mlp,LOW_POWER,0.05193958031599107,5.406190504886087
+set_a,power,mlp,FP_CORE_UTIL,0.004132762454463793,0.4301632975149995
+set_a,power,mlp,PL_TARGET_DENSITY_PCT,0.0371369821155149,3.8654451744040847
+set_a,power,mlp,CLOCK_PERIOD_ns,0.021429372162386558,2.2305006625996233
+set_a,power,mlp,adder_name_brent_kung,0.005669506137595229,0.5901170179271571
+set_a,power,mlp,adder_name_cla,0.02627157178999705,2.734506538085899
+set_a,power,mlp,adder_name_csel,0.016105251349829392,1.6763334704775257
+set_a,power,mlp,adder_name_kogge_stone,0.025648462283263954,2.6696494738140952
+set_a,power,mlp,adder_name_ripple,0.014163386952297005,1.4742122980720607
+set_a,power,mlp,mul_name_array,0.012284681460919473,1.2786650925079919
+set_a,power,mlp,mul_name_booth,0.0022037636025623608,0.22938125011222202
+set_a,power,mlp,mul_name_none,0.14652792619970245,15.251526456358224
+set_a,power,mlp,mul_name_wallace,0.028504655916449434,2.9669396483958383
+set_a,power,mlp,SYNTH_STRATEGY_AREA 0,0.03398028062183042,3.5368762961403037
+set_a,power,mlp,SYNTH_STRATEGY_AREA 2,0.025483414313881392,2.652470267522896
+set_a,power,mlp,SYNTH_STRATEGY_DELAY 1,0.0876885314158592,9.127160886624843
+set_a,power,mlp,SYNTH_STRATEGY_DELAY 4,0.024393521682677326,2.539027548919591
+set_b,area,lasso,WIDTH,0.0,0.0
+set_b,area,lasso,PIPELINE,0.0,0.0
+set_b,area,lasso,LOW_POWER,0.0,0.0
+set_b,area,lasso,FP_CORE_UTIL,0.0,0.0
+set_b,area,lasso,PL_TARGET_DENSITY_PCT,0.026789376271647958,5.236278480341713
+set_b,area,lasso,CLOCK_PERIOD_ns,0.0,0.0
+set_b,area,lasso,synth_cells,0.0,0.0
+set_b,area,lasso,synth_area_um2,0.0,0.0
+set_b,area,lasso,synth_crit_delay_ns,0.0,0.0
+set_b,area,lasso,synth_wns_tt_ns,0.0,0.0
+set_b,area,lasso,synth_wns_ss_ns,0.0,0.0
+set_b,area,lasso,synth_slew_vios,0.0,0.0
+set_b,area,lasso,synth_cap_vios,0.0,0.0
+set_b,area,lasso,synth_fanout_vios,0.0,0.0
+set_b,area,lasso,synth_power_vec_uw,0.00358371409441245,0.7004763680194053
+set_b,area,lasso,synth_power_dyn_uw,0.0,0.0
+set_b,area,lasso,synth_power_100mhz_est_uw,0.0,0.0
+set_b,area,lasso,log_synth_area,0.34643130918692133,67.7138127748016
+set_b,area,lasso,log_synth_cells,0.0745731162132597,14.576136438561901
+set_b,area,lasso,log_synth_delay,0.0,0.0
+set_b,area,lasso,log_synth_pwr_100mhz,0.007762397725145997,1.5172460811285282
+set_b,area,lasso,nl_wire_bits,0.0,0.0
+set_b,area,lasso,nl_flops,0.0,0.0
+set_b,area,lasso,nl_latches,0.0,0.0
+set_b,area,lasso,nl_conb_cells,0.0,0.0
+set_b,area,lasso,nl_comb_cells,0.0,0.0
+set_b,area,lasso,nl_buf_inv_cells,0.0007580471232376692,0.14816865455338102
+set_b,area,lasso,nl_aoi_oai_cells,0.010878505954218924,2.1263237355261366
+set_b,area,lasso,nl_xor_xnor_cells,0.0,0.0
+set_b,area,lasso,nl_mux_cells,0.0,0.0
+set_b,area,lasso,nl_simple_gate_cells,0.0,0.0
+set_b,area,lasso,nl_arith_fa_ha_cells,0.0,0.0
+set_b,area,lasso,nl_drive_ge4_cells,0.0,0.0
+set_b,area,lasso,nl_pre_cells,0.0,0.0
+set_b,area,lasso,nl_pre_xor_xnor,0.0,0.0
+set_b,area,lasso,nl_pre_mux,0.0,0.0
+set_b,area,lasso,nl_fanout_mean,0.03854895215828893,7.534817032668205
+set_b,area,lasso,nl_fanout_max,0.0022855731676243614,0.4467404343991348
+set_b,area,lasso,nl_logic_depth_est,0.0,0.0
+set_b,area,lasso,struct_adder_cells,0.0,0.0
+set_b,area,lasso,struct_mul_cells,0.0,0.0
+set_b,area,lasso,struct_shifter_cells,0.0,0.0
+set_b,area,lasso,adder_name_brent_kung,0.0,0.0
+set_b,area,lasso,adder_name_cla,0.0,0.0
+set_b,area,lasso,adder_name_csel,0.0,0.0
+set_b,area,lasso,adder_name_kogge_stone,0.0,0.0
+set_b,area,lasso,adder_name_ripple,0.0,0.0
+set_b,area,lasso,mul_name_array,0.0,0.0
+set_b,area,lasso,mul_name_booth,0.0,0.0
+set_b,area,lasso,mul_name_none,0.0,0.0
+set_b,area,lasso,mul_name_wallace,0.0,0.0
+set_b,area,lasso,SYNTH_STRATEGY_AREA 0,0.0,0.0
+set_b,area,lasso,SYNTH_STRATEGY_AREA 2,0.0,0.0
+set_b,area,lasso,SYNTH_STRATEGY_DELAY 1,0.0,0.0
+set_b,area,lasso,SYNTH_STRATEGY_DELAY 4,0.0,0.0
+set_b,cells,ridge,WIDTH,0.03778117904292378,3.6720998374287537
+set_b,cells,ridge,PIPELINE,0.008238972820496293,0.8007778349201846
+set_b,cells,ridge,LOW_POWER,0.0071370176995970225,0.6936745278552908
+set_b,cells,ridge,FP_CORE_UTIL,0.03336123777892533,3.242508543347283
+set_b,cells,ridge,PL_TARGET_DENSITY_PCT,0.00245528565631571,0.23863876903245373
+set_b,cells,ridge,CLOCK_PERIOD_ns,0.0044454371713809155,0.43206934055132445
+set_b,cells,ridge,synth_cells,0.02287190370843385,2.2230093400210214
+set_b,cells,ridge,synth_area_um2,0.019343277563080304,1.880048431363872
+set_b,cells,ridge,synth_crit_delay_ns,7.690809105921753e-05,0.007474996700199678
+set_b,cells,ridge,synth_wns_tt_ns,0.012118761117490332,1.177869559836011
+set_b,cells,ridge,synth_wns_ss_ns,0.015969626920309912,1.5521501949752208
+set_b,cells,ridge,synth_slew_vios,0.026576537071174293,2.583077075164937
+set_b,cells,ridge,synth_cap_vios,0.024835437058481975,2.4138527884826466
+set_b,cells,ridge,synth_fanout_vios,0.03209145768041684,3.119093673525305
+set_b,cells,ridge,synth_power_vec_uw,0.013657323866174008,1.327408461544094
+set_b,cells,ridge,synth_power_dyn_uw,0.013657334619088054,1.3274095066616607
+set_b,cells,ridge,synth_power_100mhz_est_uw,0.013936639318403426,1.354556217456044
+set_b,cells,ridge,log_synth_area,0.12184751216130357,11.84283394359614
+set_b,cells,ridge,log_synth_cells,0.12547783861637862,12.195679501177839
+set_b,cells,ridge,log_synth_delay,0.016470844071506858,1.6008654406623861
+set_b,cells,ridge,log_synth_pwr_100mhz,0.07967445248597844,7.7438701340842275
+set_b,cells,ridge,nl_wire_bits,0.02315842482362211,2.250857442360744
+set_b,cells,ridge,nl_flops,0.0036853163602733195,0.3581902404913913
+set_b,cells,ridge,nl_latches,0.009151824738907025,0.8895014657360525
+set_b,cells,ridge,nl_conb_cells,0.017742029932798307,1.7244169420405395
+set_b,cells,ridge,nl_comb_cells,0.023300578700883128,2.264673930961775
+set_b,cells,ridge,nl_buf_inv_cells,0.007286725322757102,0.7082251944198098
+set_b,cells,ridge,nl_aoi_oai_cells,0.023163654575271527,2.2513657422780073
+set_b,cells,ridge,nl_xor_xnor_cells,0.014912830945948032,1.4494360811239633
+set_b,cells,ridge,nl_mux_cells,0.006888671870573304,0.669536830158032
+set_b,cells,ridge,nl_simple_gate_cells,0.02182797637089714,2.121545979068183
+set_b,cells,ridge,nl_arith_fa_ha_cells,0.0,0.0
+set_b,cells,ridge,nl_drive_ge4_cells,0.014576886105595618,1.4167842945759155
+set_b,cells,ridge,nl_pre_cells,0.007752696395571621,0.753514736569479
+set_b,cells,ridge,nl_pre_xor_xnor,0.011711825339989138,1.1383178878061788
+set_b,cells,ridge,nl_pre_mux,0.03314554247726296,3.2215442774817666
+set_b,cells,ridge,nl_fanout_mean,0.0580208839328178,5.639275529625843
+set_b,cells,ridge,nl_fanout_max,0.017035166638250873,1.6557141472960188
+set_b,cells,ridge,nl_logic_depth_est,0.0026734144980693373,0.25983956013089987
+set_b,cells,ridge,struct_adder_cells,0.004402620692240825,0.42790784029981116
+set_b,cells,ridge,struct_mul_cells,0.01787121019431841,1.7369724744337462
+set_b,cells,ridge,struct_shifter_cells,0.01010666326368404,0.9823059382386408
+set_b,cells,ridge,adder_name_brent_kung,0.0015142362275882785,0.147174512442779
+set_b,cells,ridge,adder_name_cla,0.010354918300539681,1.0064348114917168
+set_b,cells,ridge,adder_name_csel,0.005925359523168755,0.5759087538537302
+set_b,cells,ridge,adder_name_kogge_stone,0.009696024748631096,0.9423943827349138
+set_b,cells,ridge,adder_name_ripple,0.007889533967940048,0.7668145128066729
+set_b,cells,ridge,mul_name_array,0.0014785097745164913,0.14370211941958172
+set_b,cells,ridge,mul_name_booth,0.003291555048453849,0.31991904605684846
+set_b,cells,ridge,mul_name_none,0.009508962442093599,0.9242130691066394
+set_b,cells,ridge,mul_name_wallace,0.008026251073858803,0.7801025804407616
+set_b,cells,ridge,SYNTH_STRATEGY_AREA 0,0.0019279750555830759,0.18738739942789845
+set_b,cells,ridge,SYNTH_STRATEGY_AREA 2,0.0008387677881344008,0.0815231058551542
+set_b,cells,ridge,SYNTH_STRATEGY_DELAY 1,0.006680403811824322,0.6492944469384702
+set_b,cells,ridge,SYNTH_STRATEGY_DELAY 4,0.0012988121298393605,0.12623660594115013
+set_b,delay,lasso,WIDTH,0.0,0.0
+set_b,delay,lasso,PIPELINE,0.0,0.0
+set_b,delay,lasso,LOW_POWER,0.0,0.0
+set_b,delay,lasso,FP_CORE_UTIL,0.0,0.0
+set_b,delay,lasso,PL_TARGET_DENSITY_PCT,0.0,0.0
+set_b,delay,lasso,CLOCK_PERIOD_ns,0.07180358291972219,23.46055794570077
+set_b,delay,lasso,synth_cells,0.0,0.0
+set_b,delay,lasso,synth_area_um2,0.0,0.0
+set_b,delay,lasso,synth_crit_delay_ns,0.0,0.0
+set_b,delay,lasso,synth_wns_tt_ns,0.0,0.0
+set_b,delay,lasso,synth_wns_ss_ns,0.0,0.0
+set_b,delay,lasso,synth_slew_vios,0.0,0.0
+set_b,delay,lasso,synth_cap_vios,0.0,0.0
+set_b,delay,lasso,synth_fanout_vios,0.0,0.0
+set_b,delay,lasso,synth_power_vec_uw,0.0,0.0
+set_b,delay,lasso,synth_power_dyn_uw,0.0,0.0
+set_b,delay,lasso,synth_power_100mhz_est_uw,0.0,0.0
+set_b,delay,lasso,log_synth_area,0.0,0.0
+set_b,delay,lasso,log_synth_cells,0.0,0.0
+set_b,delay,lasso,log_synth_delay,0.2089971841317702,68.28615438721981
+set_b,delay,lasso,log_synth_pwr_100mhz,0.0,0.0
+set_b,delay,lasso,nl_wire_bits,0.0,0.0
+set_b,delay,lasso,nl_flops,0.0,0.0
+set_b,delay,lasso,nl_latches,0.021332977422808395,6.970175200611829
+set_b,delay,lasso,nl_conb_cells,0.0,0.0
+set_b,delay,lasso,nl_comb_cells,0.0,0.0
+set_b,delay,lasso,nl_buf_inv_cells,0.0,0.0
+set_b,delay,lasso,nl_aoi_oai_cells,0.0,0.0
+set_b,delay,lasso,nl_xor_xnor_cells,0.0019655504480365336,0.642209041753729
+set_b,delay,lasso,nl_mux_cells,0.0,0.0
+set_b,delay,lasso,nl_simple_gate_cells,0.0,0.0
+set_b,delay,lasso,nl_arith_fa_ha_cells,0.0,0.0
+set_b,delay,lasso,nl_drive_ge4_cells,0.0,0.0
+set_b,delay,lasso,nl_pre_cells,0.0,0.0
+set_b,delay,lasso,nl_pre_xor_xnor,0.0005464715915186085,0.17854998200904876
+set_b,delay,lasso,nl_pre_mux,0.0,0.0
+set_b,delay,lasso,nl_fanout_mean,0.0014150828739159411,0.4623534427048081
+set_b,delay,lasso,nl_fanout_max,0.0,0.0
+set_b,delay,lasso,nl_logic_depth_est,0.0,0.0
+set_b,delay,lasso,struct_adder_cells,0.0,0.0
+set_b,delay,lasso,struct_mul_cells,0.0,0.0
+set_b,delay,lasso,struct_shifter_cells,0.0,0.0
+set_b,delay,lasso,adder_name_brent_kung,0.0,0.0
+set_b,delay,lasso,adder_name_cla,0.0,0.0
+set_b,delay,lasso,adder_name_csel,0.0,0.0
+set_b,delay,lasso,adder_name_kogge_stone,0.0,0.0
+set_b,delay,lasso,adder_name_ripple,0.0,0.0
+set_b,delay,lasso,mul_name_array,0.0,0.0
+set_b,delay,lasso,mul_name_booth,0.0,0.0
+set_b,delay,lasso,mul_name_none,0.0,0.0
+set_b,delay,lasso,mul_name_wallace,0.0,0.0
+set_b,delay,lasso,SYNTH_STRATEGY_AREA 0,0.0,0.0
+set_b,delay,lasso,SYNTH_STRATEGY_AREA 2,0.0,0.0
+set_b,delay,lasso,SYNTH_STRATEGY_DELAY 1,0.0,0.0
+set_b,delay,lasso,SYNTH_STRATEGY_DELAY 4,0.0,0.0
+set_b,delay_norm,mlp,WIDTH,0.0016088182394202065,1.690057237458129
+set_b,delay_norm,mlp,PIPELINE,0.000505844563172273,0.5313877255184781
+set_b,delay_norm,mlp,LOW_POWER,0.0012359155129558679,1.298324388907103
+set_b,delay_norm,mlp,FP_CORE_UTIL,0.001293358442157631,1.3586679602686642
+set_b,delay_norm,mlp,PL_TARGET_DENSITY_PCT,0.0026547997404498783,2.7888566933243135
+set_b,delay_norm,mlp,CLOCK_PERIOD_ns,0.000581456368527746,0.6108176298713437
+set_b,delay_norm,mlp,synth_cells,5.892713663577991e-05,0.06190272543769438
+set_b,delay_norm,mlp,synth_area_um2,0.0003995216212440616,0.4196958928982983
+set_b,delay_norm,mlp,synth_crit_delay_ns,0.0002460778575759021,0.25850382223676366
+set_b,delay_norm,mlp,synth_wns_tt_ns,0.010994101133930415,11.549260031662687
+set_b,delay_norm,mlp,synth_wns_ss_ns,0.00993500660180386,10.436685388166678
+set_b,delay_norm,mlp,synth_slew_vios,0.0009092472017319766,0.9551606118535022
+set_b,delay_norm,mlp,synth_cap_vios,0.0005050900074001872,0.5305950676454924
+set_b,delay_norm,mlp,synth_fanout_vios,0.0106659905622315,11.204581165648515
+set_b,delay_norm,mlp,synth_power_vec_uw,0.0006128380767435023,0.6437839910141361
+set_b,delay_norm,mlp,synth_power_dyn_uw,0.0008265627410902726,0.8683009109197323
+set_b,delay_norm,mlp,synth_power_100mhz_est_uw,0.001861985763495622,1.9560087264884924
+set_b,delay_norm,mlp,log_synth_area,0.00019414663219923252,0.20395027408110655
+set_b,delay_norm,mlp,log_synth_cells,0.00023908960794176524,0.2511626934616489
+set_b,delay_norm,mlp,log_synth_delay,0.0015593491480710678,1.6380901514215989
+set_b,delay_norm,mlp,log_synth_pwr_100mhz,0.001981166406567881,2.0812075236265546
+set_b,delay_norm,mlp,nl_wire_bits,0.00011226550210061645,0.117934468725563
+set_b,delay_norm,mlp,nl_flops,0.00016894755091960724,0.1774787382354697
+set_b,delay_norm,mlp,nl_latches,0.0010524873091188255,1.105633781694408
+set_b,delay_norm,mlp,nl_conb_cells,0.004474884316935751,4.700848387541072
+set_b,delay_norm,mlp,nl_comb_cells,4.549042043372784e-05,0.047787507877050044
+set_b,delay_norm,mlp,nl_buf_inv_cells,0.0027979584995159418,2.9392444070739527
+set_b,delay_norm,mlp,nl_aoi_oai_cells,0.0004131451456857939,0.43400735178052424
+set_b,delay_norm,mlp,nl_xor_xnor_cells,0.0018205547439141359,1.912485603252275
+set_b,delay_norm,mlp,nl_mux_cells,0.0011226753191232244,1.1793660103478247
+set_b,delay_norm,mlp,nl_simple_gate_cells,0.0005452660424055825,0.5727998345169256
+set_b,delay_norm,mlp,nl_arith_fa_ha_cells,0.0,0.0
+set_b,delay_norm,mlp,nl_drive_ge4_cells,0.002092612014559855,2.198280696813375
+set_b,delay_norm,mlp,nl_pre_cells,0.0006070270223374853,0.6376795011994935
+set_b,delay_norm,mlp,nl_pre_xor_xnor,0.0013823161276695249,1.4521176592732465
+set_b,delay_norm,mlp,nl_pre_mux,0.0012338064322407246,1.296108807905053
+set_b,delay_norm,mlp,nl_fanout_mean,0.003575097298706082,3.755625661275887
+set_b,delay_norm,mlp,nl_fanout_max,0.00809441268867363,8.50314871641178
+set_b,delay_norm,mlp,nl_logic_depth_est,0.0023642367380242034,2.483621401260463
+set_b,delay_norm,mlp,struct_adder_cells,0.0051742290294667275,5.435507259457517
+set_b,delay_norm,mlp,struct_mul_cells,0.001644327417384523,1.7273594893498094
+set_b,delay_norm,mlp,struct_shifter_cells,0.002097773088249733,2.2037023844402985
+set_b,delay_norm,mlp,adder_name_brent_kung,0.0004401791937034911,0.4624065129726334
+set_b,delay_norm,mlp,adder_name_cla,0.0010134128994556501,1.0645862679153173
+set_b,delay_norm,mlp,adder_name_csel,0.0003718198749642684,0.3905953173060763
+set_b,delay_norm,mlp,adder_name_kogge_stone,0.00021726370535537137,0.22823466857582675
+set_b,delay_norm,mlp,adder_name_ripple,0.0,0.0
+set_b,delay_norm,mlp,mul_name_array,0.00026417868829859786,0.2775186737702228
+set_b,delay_norm,mlp,mul_name_booth,8.586107849086445e-05,0.09019672549942091
+set_b,delay_norm,mlp,mul_name_none,0.0008209897766331165,0.8624465336606156
+set_b,delay_norm,mlp,mul_name_wallace,0.0003173927528738148,0.3334198394620792
+set_b,delay_norm,mlp,SYNTH_STRATEGY_AREA 0,0.0008312464293207854,0.8732211069978351
+set_b,delay_norm,mlp,SYNTH_STRATEGY_AREA 2,0.00011213606434254163,0.11779849486942773
+set_b,delay_norm,mlp,SYNTH_STRATEGY_DELAY 1,0.0005585338410376607,0.5867376048342002
+set_b,delay_norm,mlp,SYNTH_STRATEGY_DELAY 4,0.00047130111958417284,0.49509997379343884
+set_b,power,lasso,WIDTH,0.0,0.0
+set_b,power,lasso,PIPELINE,0.016375025843815647,3.3552350934070914
+set_b,power,lasso,LOW_POWER,0.0,0.0
+set_b,power,lasso,FP_CORE_UTIL,0.0,0.0
+set_b,power,lasso,PL_TARGET_DENSITY_PCT,0.0,0.0
+set_b,power,lasso,CLOCK_PERIOD_ns,0.0,0.0
+set_b,power,lasso,synth_cells,0.0,0.0
+set_b,power,lasso,synth_area_um2,0.0,0.0
+set_b,power,lasso,synth_crit_delay_ns,0.0,0.0
+set_b,power,lasso,synth_wns_tt_ns,0.0,0.0
+set_b,power,lasso,synth_wns_ss_ns,0.005807236579309733,1.1899000436677865
+set_b,power,lasso,synth_slew_vios,0.0,0.0
+set_b,power,lasso,synth_cap_vios,0.0,0.0
+set_b,power,lasso,synth_fanout_vios,0.0,0.0
+set_b,power,lasso,synth_power_vec_uw,0.04494460564412864,9.209128556794024
+set_b,power,lasso,synth_power_dyn_uw,0.0,0.0
+set_b,power,lasso,synth_power_100mhz_est_uw,0.0,0.0
+set_b,power,lasso,log_synth_area,0.20298512981630665,41.59155762533853
+set_b,power,lasso,log_synth_cells,0.059770574178239964,12.246962536041552
+set_b,power,lasso,log_synth_delay,0.0,0.0
+set_b,power,lasso,log_synth_pwr_100mhz,0.10014089285923196,20.518821845604005
+set_b,power,lasso,nl_wire_bits,0.0,0.0
+set_b,power,lasso,nl_flops,0.003046513978872823,0.6242292813436884
+set_b,power,lasso,nl_latches,0.0,0.0
+set_b,power,lasso,nl_conb_cells,0.0,0.0
+set_b,power,lasso,nl_comb_cells,0.0,0.0
+set_b,power,lasso,nl_buf_inv_cells,0.0,0.0
+set_b,power,lasso,nl_aoi_oai_cells,0.008556473483116465,1.7532173921546568
+set_b,power,lasso,nl_xor_xnor_cells,0.0017522134742322948,0.3590277167168754
+set_b,power,lasso,nl_mux_cells,0.0,0.0
+set_b,power,lasso,nl_simple_gate_cells,0.0,0.0
+set_b,power,lasso,nl_arith_fa_ha_cells,0.0,0.0
+set_b,power,lasso,nl_drive_ge4_cells,0.0,0.0
+set_b,power,lasso,nl_pre_cells,0.0,0.0
+set_b,power,lasso,nl_pre_xor_xnor,0.0,0.0
+set_b,power,lasso,nl_pre_mux,0.0,0.0
+set_b,power,lasso,nl_fanout_mean,0.023245105996341168,4.762911285318491
+set_b,power,lasso,nl_fanout_max,0.021420296235461794,4.3890086236132815
+set_b,power,lasso,nl_logic_depth_est,0.0,0.0
+set_b,power,lasso,struct_adder_cells,0.0,0.0
+set_b,power,lasso,struct_mul_cells,0.0,0.0
+set_b,power,lasso,struct_shifter_cells,0.0,0.0
+set_b,power,lasso,adder_name_brent_kung,0.0,0.0
+set_b,power,lasso,adder_name_cla,0.0,0.0
+set_b,power,lasso,adder_name_csel,0.0,0.0
+set_b,power,lasso,adder_name_kogge_stone,0.0,0.0
+set_b,power,lasso,adder_name_ripple,0.0,0.0
+set_b,power,lasso,mul_name_array,0.0,0.0
+set_b,power,lasso,mul_name_booth,0.0,0.0
+set_b,power,lasso,mul_name_none,0.0,0.0
+set_b,power,lasso,mul_name_wallace,0.0,0.0
+set_b,power,lasso,SYNTH_STRATEGY_AREA 0,0.0,0.0
+set_b,power,lasso,SYNTH_STRATEGY_AREA 2,0.0,0.0
+set_b,power,lasso,SYNTH_STRATEGY_DELAY 1,0.0,0.0
+set_b,power,lasso,SYNTH_STRATEGY_DELAY 4,0.0,0.0

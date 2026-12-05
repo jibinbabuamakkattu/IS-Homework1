@@ -16,3 +16,8 @@
 |---|---|
 | The author's instructions use `make` and Linux paths. `make` is not installed on this Windows machine. | Run the three Python scripts directly (see `RUN.md`). |
 | The full requirements file also lists tools for hardware simulation and notebooks (`cocotb`, `pytest`, `nbformat`, `ipykernel`), not needed for the machine learning part. | Installed only the remaining six packages. |
+
+## 2026-12-05 - Step 3: saved the author's published results
+
+- Running the scripts overwrites the author's output files, so they were copied to
+  `results/published_by_author/` first, to compare with my own results.
