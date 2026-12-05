@@ -47,8 +47,8 @@
 - Set B cross-validation errors match to two decimals: area 4.73 %, cells 6.02 %, power 7.14 %, delay 9.31 %.
 - Largest differences (all in Set A): 0.08 points in cross-validation, 0.35 points in the held-out test.
   The cause of these small differences was not investigated.
-- With Set A, the simple ratio rule has lower error than the best model for area, cells and power.
-  With Set B, the best model beats the rule for every target.
+- The ratio rule uses synthesis values. Models without them (Set A) were worse than this rule
+  for area, cells and power; models with them (Set B) beat it for every target.
 
 ## 2026-12-05 - Step 7: prepared the test on different data
 
