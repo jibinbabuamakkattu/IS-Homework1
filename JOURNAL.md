@@ -67,3 +67,15 @@
 | With only two designs, testing on an unseen design is not meaningful (their sizes differ greatly and no column describes the design). | Test on unseen settings of known designs, and add a per-design average as a baseline. |
 | Targets are defined differently: core area (not standard-cell area), and a different power measure. | Compare patterns, not exact percentages. |
 | Power columns are labelled uW but the values look implausibly small. | Noted as a possible unit error (not confirmed). Percentage error does not depend on units. |
+
+## 2026-12-05 - Step 8: ran the test on different data
+
+- Ran without errors in 67.8 s. Output in `logs/4_other_data.log`, tables in `results/other_data/`.
+- Best model for all four targets: random forest (error: area 0.97 %, cells 0.07 %, power 0.71 %, delay 0.96 %).
+- The linear models (ridge, lasso) were the weakest ML models for cells, delay and power.
+  For delay their error (7.1-7.5 %) is higher than the per-design average rule (5.3 %).
+- Errors are much lower than on the original data, but the task is easier: only two designs,
+  few different outcome values, and every tested setting belongs to a design seen in training.
+  This does not show that the models would work on a new design.
+- 288 of the 344 rows are `spm`, so overall numbers mostly reflect that design.
+  `picorv32` errors are higher: area 2.35 %, cells 0.37 %, power 3.46 %, delay 4.54 %.

@@ -1,0 +1,21 @@
+Rows in file: 1053 | passing rows used: 344
+Passing rows per design: {'spm': 288, 'picorv32': 56}
+Unique setting groups: 344
+How many different values each target takes, per design:
+          core_area_um2  cell_count  power_total  critical_path_ns
+design                                                            
+picorv32             14           4           56                47
+spm                  10           2           18                 5
+[CV] target=area   folds=15
+[CV] target=cells  folds=15
+[CV] target=power  folds=15
+[CV] target=delay  folds=15
+
+=== OTHER DATA: error in % (MAPE), lower is better ===
+target  mean_all  mean_per_design best_model  best_mape  best_r2  best_picorv32  mean_picorv32  best_spm  mean_spm
+  area     79.86            14.25         rf       0.97     1.00           2.35          11.14      0.70     14.89
+ cells     83.24            17.56         rf       0.07     1.00           0.37           9.22      0.01     19.17
+ power     86.00            10.28         rf       0.71     1.00           3.46          19.71      0.15      8.44
+ delay     38.61             5.30         rf       0.96     0.98           4.54          26.39      0.14      1.12
+
+Done in 67.8s -> saved in E:\JB\VILNIUS\Intelligent systems\HW1-ppa-ml\results\other_data
