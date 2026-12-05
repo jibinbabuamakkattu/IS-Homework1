@@ -1,0 +1,42 @@
+====================================================================
+ML DATA AUDIT (data/ml_table.csv)
+====================================================================
+Total PnR rows: 67 | Unique design_id groups: 43
+synth_source_used counts: {'openlane': 67}
+
+Rows & unique designs by design_family:
+               rows  unique_designs  clean_rows  power_rows                         widths
+design_family                                                                             
+adder_only       44              20          30          37  {8: 8, 16: 16, 24: 12, 32: 8}
+lowpower          6               6           1           5    {8: 1, 16: 3, 24: 1, 32: 1}
+mul_other         5               5           3           5                  {8: 2, 16: 3}
+pipelined        12              12           4          12           {8: 3, 16: 5, 24: 4}
+
+Rows by WIDTH x status:
+status  antenna_fail  clean  partial_fail  slew_fail  timing_fail  All
+WIDTH                                                                 
+8                  1      8             4          0            1   14
+16                 2     18             3          0            4   27
+24                 3      6             5          2            1   17
+32                 2      6             1          0            0    9
+All                8     38            13          2            6   67
+
+Rows by design_family x status:
+status         antenna_fail  clean  partial_fail  slew_fail  timing_fail  All
+design_family                                                                
+adder_only                6     30             3          0            5   44
+lowpower                  0      1             5          0            0    6
+mul_other                 1      3             0          0            1    5
+pipelined                 1      4             5          2            0   12
+All                       8     38            13          2            6   67
+
+Non-missing target counts (Primary any-status vs Sensitivity clean-only):
+  stdcell_area_um2 / log_area          primary n=67 (43 designs) | clean-only n=38 (25 designs)
+  cell_count / log_cells               primary n=67 (43 designs) | clean-only n=38 (25 designs)
+  pwr_100mhz_vcd_tot_uw / log_power    primary n=59 (42 designs) | clean-only n=38 (25 designs)
+  crit_path_delay_tt_ns / log_delay    primary n=67 (43 designs) | clean-only n=38 (25 designs)
+  delay_norm_synth                     primary n=67 (43 designs) | clean-only n=38 (25 designs)
+
+Missing feature values across unified table: NONE (0 missing)
+====================================================================
+Wrote 67 rows x 94 cols -> E:\JB\VILNIUS\Intelligent systems\HW1-ppa-ml\code\data\ml_table.csv

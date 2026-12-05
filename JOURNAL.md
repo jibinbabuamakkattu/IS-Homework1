@@ -21,3 +21,10 @@
 
 - Running the scripts overwrites the author's output files, so they were copied to
   `results/published_by_author/` first, to compare with my own results.
+
+## 2026-12-05 - Step 4: prepared the data (`prepare_data.py`)
+
+- Ran without errors. Output in `logs/1_prepare.log`.
+- 67 layout runs, 43 unique designs, 94 columns, no missing feature values.
+- 38 runs are "clean"; the other 29 have some sign-off failure. Power is available for 59 runs.
+- The regenerated table is identical to the author's `ml_table.csv`.
