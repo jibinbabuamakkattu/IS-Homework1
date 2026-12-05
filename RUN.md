@@ -16,10 +16,10 @@ loading such a file from an unknown source can run code. Training creates new on
 
 ## Run
 
-Start from the folder that contains this file.
+Use PowerShell 7 (`pwsh`) and keep the same window open for all three scripts.
 
 ```powershell
-cd code
+cd "E:\JB\VILNIUS\Intelligent systems\HW1-ppa-ml\code"
 $env:PYTHONUTF8 = "1"
 $env:PYTHONUNBUFFERED = "1"
 $env:MPLBACKEND = "Agg"
@@ -36,4 +36,4 @@ $env:OPENBLAS_NUM_THREADS = "1"
 | `PYTHONUTF8` | Read and print text as UTF-8 |
 | `PYTHONUNBUFFERED` | Show progress while the script runs |
 | `MPLBACKEND=Agg` | Save plots to files without opening windows |
-| `OPENBLAS_NUM_THREADS` | The author reports high CPU use without it |
+| `OPENBLAS_NUM_THREADS` | The author reports high CPU use without it (`train.py` also sets it itself) |
