@@ -1,0 +1,11 @@
+feature_set,target,model_author,model_mine,mape_author,mape_mine,diff,holdout_author,holdout_mine,ratio_baseline,mean_baseline
+set_a,area,gbr,gbr,16.5,16.5,0.0,11.41,11.41,6.88,52.18
+set_a,cells,mlp,mlp,18.45,18.53,0.08,19.32,18.97,7.79,57.67
+set_a,power,mlp,mlp,14.86,14.89,0.03,14.98,15.25,13.74,47.32
+set_a,delay,mlp,mlp,11.55,11.55,0.0,17.28,17.28,11.66,30.58
+set_a,delay_norm,ridge,ridge,10.64,10.64,0.0,6.15,6.15,11.66,11.42
+set_b,area,lasso,lasso,4.73,4.73,0.0,4.9,4.9,6.88,52.18
+set_b,cells,ridge,ridge,6.02,6.02,0.0,4.81,4.81,7.79,57.67
+set_b,power,lasso,lasso,7.14,7.14,0.0,7.2,7.2,13.74,47.32
+set_b,delay,lasso,lasso,9.31,9.31,0.0,7.41,7.41,11.66,30.58
+set_b,delay_norm,mlp,mlp,7.32,7.32,0.0,4.9,4.9,11.66,11.42

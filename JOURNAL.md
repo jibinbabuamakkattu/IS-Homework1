@@ -38,3 +38,14 @@
 |---|---|
 | PowerShell reported that `..\.venv\Scripts\python.exe` "is not recognized". The file existed and the same path worked in a separate check. Cause not confirmed. | Stored the path in a variable (`$py = "..\.venv\Scripts\python.exe"`) and ran `& $py ...`. |
 | A long pasted command was cut off after `Tee-Object`, so PowerShell asked for `FilePath`. | Cancelled with Ctrl+C and used the shorter command above. |
+
+## 2026-12-05 - Step 6: evaluated (`evaluate.py`) and compared with the author
+
+- Ran without errors. Output in `logs/3_evaluate.log`, screenshot `screenshots/03_results.png`.
+- My outputs are in `results/my_run/`; the comparison is in `results/comparison_with_author.csv`.
+- Best model is the same as the author's for all 10 rows.
+- Set B cross-validation errors match to two decimals: area 4.73 %, cells 6.02 %, power 7.14 %, delay 9.31 %.
+- Largest differences (all in Set A): 0.08 points in cross-validation, 0.35 points in the held-out test.
+  The cause of these small differences was not investigated.
+- With Set A, the simple ratio rule has lower error than the best model for area, cells and power.
+  With Set B, the best model beats the rule for every target.

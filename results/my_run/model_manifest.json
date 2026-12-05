@@ -1,0 +1,215 @@
+{
+  "n_pnr_rows": 67,
+  "n_unique_designs": 43,
+  "domain_bounds": {
+    "WIDTH_values": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "adder_values": [
+      "brent_kung",
+      "cla",
+      "csel",
+      "kogge_stone",
+      "ripple"
+    ],
+    "mul_values": [
+      "array",
+      "booth",
+      "none",
+      "wallace"
+    ],
+    "strategy_values": [
+      "AREA 0",
+      "AREA 2",
+      "DELAY 1",
+      "DELAY 4"
+    ],
+    "FP_CORE_UTIL_range": [
+      30.0,
+      65.0
+    ],
+    "PL_TARGET_DENSITY_PCT_range": [
+      45.0,
+      87.0
+    ],
+    "CLOCK_PERIOD_ns_range": [
+      4.2,
+      52.55
+    ],
+    "mul_max_width_pnr": 24,
+    "non_adder_w24_count": 4,
+    "non_adder_w32_mul_count": 0
+  },
+  "best_models": {
+    "set_a__area": {
+      "feature_set": "set_a",
+      "target": "area",
+      "best_model": "gbr",
+      "best_params": {
+        "max_depth": 2,
+        "learning_rate": 0.06
+      },
+      "n_train": 67,
+      "n_designs": 43,
+      "cv_log_rmse_mean": 0.20800825720426516,
+      "cv_mape_mean": 16.49713035725383,
+      "cv_mape_std": 3.3038424402555395,
+      "cv_r2_mean": 0.7855714280406285,
+      "model_file": "ml\\models\\set_a__area.joblib"
+    },
+    "set_a__cells": {
+      "feature_set": "set_a",
+      "target": "cells",
+      "best_model": "mlp",
+      "best_params": {
+        "hidden": [
+          16,
+          8
+        ],
+        "alpha": 1.0
+      },
+      "n_train": 67,
+      "n_designs": 43,
+      "cv_log_rmse_mean": 0.23165447404512102,
+      "cv_mape_mean": 18.527914031401806,
+      "cv_mape_std": 4.977155614120043,
+      "cv_r2_mean": 0.8035405862208128,
+      "model_file": "ml\\models\\set_a__cells.joblib"
+    },
+    "set_a__delay": {
+      "feature_set": "set_a",
+      "target": "delay",
+      "best_model": "mlp",
+      "best_params": {
+        "hidden": [
+          16,
+          8
+        ],
+        "alpha": 1.0
+      },
+      "n_train": 67,
+      "n_designs": 43,
+      "cv_log_rmse_mean": 0.15060770094830847,
+      "cv_mape_mean": 11.554129556312178,
+      "cv_mape_std": 2.832978093990821,
+      "cv_r2_mean": 0.8373601343527296,
+      "model_file": "ml\\models\\set_a__delay.joblib"
+    },
+    "set_a__delay_norm": {
+      "feature_set": "set_a",
+      "target": "delay_norm",
+      "best_model": "ridge",
+      "best_params": {
+        "alpha": 50.0
+      },
+      "n_train": 67,
+      "n_designs": 43,
+      "cv_log_rmse_mean": 0.13321395935716765,
+      "cv_mape_mean": 10.64175706826485,
+      "cv_mape_std": 2.6028195271525605,
+      "cv_r2_mean": -0.013403260455834192,
+      "model_file": "ml\\models\\set_a__delay_norm.joblib"
+    },
+    "set_a__power": {
+      "feature_set": "set_a",
+      "target": "power",
+      "best_model": "mlp",
+      "best_params": {
+        "hidden": [
+          16,
+          8
+        ],
+        "alpha": 1.0
+      },
+      "n_train": 59,
+      "n_designs": 42,
+      "cv_log_rmse_mean": 0.19735931247228125,
+      "cv_mape_mean": 14.885585332316019,
+      "cv_mape_std": 4.491379450437135,
+      "cv_r2_mean": 0.783859387871022,
+      "model_file": "ml\\models\\set_a__power.joblib"
+    },
+    "set_b__area": {
+      "feature_set": "set_b",
+      "target": "area",
+      "best_model": "lasso",
+      "best_params": {
+        "alpha": 0.01
+      },
+      "n_train": 67,
+      "n_designs": 43,
+      "cv_log_rmse_mean": 0.064592083056546,
+      "cv_mape_mean": 4.72786436590474,
+      "cv_mape_std": 1.2828394841460544,
+      "cv_r2_mean": 0.9691589749039825,
+      "model_file": "ml\\models\\set_b__area.joblib"
+    },
+    "set_b__cells": {
+      "feature_set": "set_b",
+      "target": "cells",
+      "best_model": "ridge",
+      "best_params": {
+        "alpha": 1.0
+      },
+      "n_train": 67,
+      "n_designs": 43,
+      "cv_log_rmse_mean": 0.08047078352997869,
+      "cv_mape_mean": 6.023260939039344,
+      "cv_mape_std": 2.0102177252291886,
+      "cv_r2_mean": 0.9652051666316492,
+      "model_file": "ml\\models\\set_b__cells.joblib"
+    },
+    "set_b__delay": {
+      "feature_set": "set_b",
+      "target": "delay",
+      "best_model": "lasso",
+      "best_params": {
+        "alpha": 0.04
+      },
+      "n_train": 67,
+      "n_designs": 43,
+      "cv_log_rmse_mean": 0.1253799802150565,
+      "cv_mape_mean": 9.313845001023418,
+      "cv_mape_std": 2.0788027634731407,
+      "cv_r2_mean": 0.8033243494540984,
+      "model_file": "ml\\models\\set_b__delay.joblib"
+    },
+    "set_b__delay_norm": {
+      "feature_set": "set_b",
+      "target": "delay_norm",
+      "best_model": "mlp",
+      "best_params": {
+        "hidden": [
+          16,
+          8
+        ],
+        "alpha": 1.0
+      },
+      "n_train": 67,
+      "n_designs": 43,
+      "cv_log_rmse_mean": 0.09814111492233843,
+      "cv_mape_mean": 7.318065273163565,
+      "cv_mape_std": 2.2442671994895305,
+      "cv_r2_mean": 0.47027211690336596,
+      "model_file": "ml\\models\\set_b__delay_norm.joblib"
+    },
+    "set_b__power": {
+      "feature_set": "set_b",
+      "target": "power",
+      "best_model": "lasso",
+      "best_params": {
+        "alpha": 0.01
+      },
+      "n_train": 59,
+      "n_designs": 42,
+      "cv_log_rmse_mean": 0.09334403814283633,
+      "cv_mape_mean": 7.136258480289382,
+      "cv_mape_std": 1.926424203036325,
+      "cv_r2_mean": 0.9192580948513296,
+      "model_file": "ml\\models\\set_b__power.joblib"
+    }
+  }
+}

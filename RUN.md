@@ -26,9 +26,10 @@ $env:MPLBACKEND = "Agg"
 $env:OPENBLAS_NUM_THREADS = "1"
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
 
-..\.venv\Scripts\python.exe ml\prepare_data.py 2>&1 | Tee-Object ..\logs\1_prepare.log
-..\.venv\Scripts\python.exe ml\train.py --seeds 3 2>&1 | Tee-Object ..\logs\2_train.log
-..\.venv\Scripts\python.exe ml\evaluate.py 2>&1 | Tee-Object ..\logs\3_evaluate.log
+$py = "..\.venv\Scripts\python.exe"
+& $py ml\prepare_data.py 2>&1 | Tee-Object ..\logs\1_prepare.log
+& $py ml\train.py --seeds 3 2>&1 | Tee-Object ..\logs\2_train.log
+& $py ml\evaluate.py 2>&1 | Tee-Object ..\logs\3_evaluate.log
 ```
 
 | Setting | Purpose |

@@ -1,0 +1,26 @@
+{
+  "non_lp": {
+    "n_rows": 56,
+    "hold_neg_count": 0,
+    "hold_min_ns": 0.0,
+    "hold_median_ns": 0.0,
+    "n_power": 49,
+    "med_pwr_vec_uw": 2292.359,
+    "med_synth_pwr_vec_uw": 1494.563,
+    "med_pwr_100mhz_vcd_uw": 2313.403,
+    "med_vec_to_vcd_ratio": 0.9675521251105621,
+    "med_vcd_activity": 0.08244
+  },
+  "low_power": {
+    "n_rows": 11,
+    "hold_neg_count": 10,
+    "hold_min_ns": -0.0198,
+    "hold_median_ns": -0.0081,
+    "n_power": 10,
+    "med_pwr_vec_uw": 627.7915,
+    "med_synth_pwr_vec_uw": 372.5225,
+    "med_pwr_100mhz_vcd_uw": 2903.6099999999997,
+    "med_vec_to_vcd_ratio": 0.3213281040069135,
+    "med_vcd_activity": 0.059855
+  }
+}

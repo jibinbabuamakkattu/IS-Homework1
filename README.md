@@ -21,4 +21,6 @@ The original code is not copied into this repository. It is downloaded into `cod
 | `requirements_installed.txt` | Exact versions installed |
 | `logs/` | Terminal output of each step |
 | `results/published_by_author/` | The author's own results, saved before running |
+| `results/my_run/` | My results |
+| `results/comparison_with_author.csv` | My results next to the author's |
 | `screenshots/` | Evidence of execution |
