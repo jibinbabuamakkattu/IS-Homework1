@@ -49,3 +49,21 @@
   The cause of these small differences was not investigated.
 - With Set A, the simple ratio rule has lower error than the best model for area, cells and power.
   With Set B, the best model beats the rule for every target.
+
+## 2026-12-05 - Step 7: prepared the test on different data
+
+- Chose a public dataset of chip layout runs (`extra_data/SOURCE.md`) and wrote
+  `extra_data/run_other_data.py`. It reuses the original's six models, hyperparameter
+  choices, cross-validation folds and error measures.
+- Checked that the script runs using one target and one repeat. That check was not saved.
+
+| Problem found in the new data | How it is handled |
+|---|---|
+| The dataset page describes 1,440 runs; the file has 1,053. | Use what is in the file and report it. |
+| 709 runs failed and many of their values are `-1` (missing). | Use only the 344 passing runs. The original also kept failed runs that had measured values. |
+| The third design (`ai_accel`) has no passing run. | Two designs remain: `spm` (288 rows), `picorv32` (56 rows). |
+| 72 rows repeat the settings of another row (all among failed runs). | Grouping by settings guards against it; no effect on the passing rows. |
+| No synthesis-stage input columns. | Compare with the original's Set A (settings only). The ratio rule is not possible. |
+| With only two designs, testing on an unseen design is not meaningful (their sizes differ greatly and no column describes the design). | Test on unseen settings of known designs, and add a per-design average as a baseline. |
+| Targets are defined differently: core area (not standard-cell area), and a different power measure. | Compare patterns, not exact percentages. |
+| Power columns are labelled uW but the values look implausibly small. | Noted as a possible unit error (not confirmed). Percentage error does not depend on units. |

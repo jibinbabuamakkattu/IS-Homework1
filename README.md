@@ -19,6 +19,8 @@ The original code is not copied into this repository. It is downloaded into `cod
 | `RUN.md` | How to set up and run the example on Windows |
 | `requirements.txt` | Packages needed |
 | `requirements_installed.txt` | Exact versions installed |
+| `extra_data/` | Second dataset, its source, and the test script |
+| `results/other_data/` | Results on the second dataset |
 | `logs/` | Terminal output of each step |
 | `results/published_by_author/` | The author's own results, saved before running |
 | `results/my_run/` | My results |

@@ -38,3 +38,11 @@ $py = "..\.venv\Scripts\python.exe"
 | `PYTHONUNBUFFERED` | Show progress while the script runs |
 | `MPLBACKEND=Agg` | Save plots to files without opening windows |
 | `OPENBLAS_NUM_THREADS` | The author reports high CPU use without it (`train.py` also sets it itself) |
+
+## Test on different data
+
+In the same window, still inside `code`:
+
+```powershell
+& $py ..\extra_data\run_other_data.py 2>&1 | Tee-Object ..\logs\4_other_data.log
+```
