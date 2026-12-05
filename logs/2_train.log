@@ -1,0 +1,17 @@
+Loaded 67 rows (43 design_ids) from E:\JB\VILNIUS\Intelligent systems\HW1-ppa-ml\code\data\ml_table.csv
+Running Primary Repeated GroupKFold CV...
+[CV] target=area       n=67 (43 designs), folds=15
+[CV] target=cells      n=67 (43 designs), folds=15
+[CV] target=power      n=59 (42 designs), folds=15
+[CV] target=delay      n=67 (43 designs), folds=15
+[CV] target=delay_norm n=67 (43 designs), folds=15
+Running 20% Held-out Design Split Evaluation...
+Running Leave-One-Family-Out (LOFO) Generalization...
+Running Clean-Only Sensitivity Check (n=38, 25 designs)...
+[CV] target=area       n=38 (25 designs), folds=15
+[CV] target=cells      n=38 (25 designs), folds=15
+[CV] target=power      n=38 (25 designs), folds=15
+[CV] target=delay      n=38 (25 designs), folds=15
+[CV] target=delay_norm n=38 (25 designs), folds=15
+Training & evaluation complete in 486.3s -> saved outputs in E:\JB\VILNIUS\Intelligent systems\HW1-ppa-ml\code\ml\outputs
+Saved 10 best deployable pipelines in E:\JB\VILNIUS\Intelligent systems\HW1-ppa-ml\code\ml\models

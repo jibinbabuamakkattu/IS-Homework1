@@ -28,3 +28,13 @@
 - 67 layout runs, 43 unique designs, 94 columns, no missing feature values.
 - 38 runs are "clean"; the other 29 have some sign-off failure. Power is available for 59 runs.
 - The regenerated table is identical to the author's `ml_table.csv`.
+
+## 2026-12-05 - Step 5: trained the models (`train.py --seeds 3`)
+
+- Finished in 486.3 s (about 8 minutes). Output in `logs/2_train.log`.
+- 5 targets, repeated 5-group cross-validation with 3 seeds (15 folds), grouped by design.
+
+| Problem | Solution |
+|---|---|
+| PowerShell reported that `..\.venv\Scripts\python.exe` "is not recognized". The file existed and the same path worked in a separate check. Cause not confirmed. | Stored the path in a variable (`$py = "..\.venv\Scripts\python.exe"`) and ran `& $py ...`. |
+| A long pasted command was cut off after `Tee-Object`, so PowerShell asked for `FilePath`. | Cancelled with Ctrl+C and used the shorter command above. |
